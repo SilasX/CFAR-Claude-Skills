@@ -1,5 +1,6 @@
 # CFAR Rationality Skills for Claude
 
+
 A collection of 12 Claude skills based on techniques taught at [CFAR](https://rationality.org/) (Center for Applied Rationality) workshops. Each skill turns Claude into a rationality coach that can help you **design**, **practice**, and **execute** evidence-based thinking techniques.
 
 ## What Are These?
