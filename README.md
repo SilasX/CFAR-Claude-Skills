@@ -30,6 +30,7 @@ Just tell Claude which mode you want, or it will figure it out from context.
 | **Resolve Cycles** | Break decision paralysis with 5-minute time-boxed problem-solving sprints. Two cycles: "Solve It" then "Plan It." |
 | **Freedom of Action** | Expand your perceived action space by testing whether constraints are real or assumed. |
 | **Pride / Self-Recognition** | Convert frustrations into recognized values. Discover what you care about by examining what bothers you. |
+| **Who-Friending** | Form meaningful connections with others by surfacing aspects of your and their individuality. |
 
 ---
 
@@ -111,12 +112,13 @@ cp -r focusing ~/.claude/skills/
 cp -r resolve-cycles ~/.claude/skills/
 cp -r freedom-of-action ~/.claude/skills/
 cp -r pride-self-recognition ~/.claude/skills/
+cp -r who-friending ~/.claude/skills/
 ```
 
 Or copy all 12 at once with this shortcut:
 
 ```
-for skill in goal-factoring trigger-action-planning double-crux internal-double-crux murphyjitsu hamming-questions aversion-factoring bucket-errors focusing resolve-cycles freedom-of-action pride-self-recognition; do
+for skill in goal-factoring trigger-action-planning double-crux internal-double-crux murphyjitsu hamming-questions aversion-factoring bucket-errors focusing resolve-cycles freedom-of-action pride-self-recognition who-friending; do
   cp -r "$skill" ~/.claude/skills/
 done
 ```
@@ -187,6 +189,8 @@ CFAR-Claude-Skills/
 │   └── SKILL.md
 ├── pride-self-recognition/
 │   └── SKILL.md
+├── who-friending/
+│   └── SKILL.md
 └── dist/                            ← Pre-packaged .skill files for easy upload
     ├── goal-factoring.skill
     ├── trigger-action-planning.skill
@@ -200,6 +204,7 @@ CFAR-Claude-Skills/
     ├── resolve-cycles.skill
     ├── freedom-of-action.skill
     └── pride-self-recognition.skill
+    └── who-friending.skill
 ```
 
 Each skill folder contains a `SKILL.md` file — that's the instruction file that teaches Claude the technique. The `dist` folder contains pre-packaged versions of each skill for easy upload to the web or desktop app.
